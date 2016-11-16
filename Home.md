@@ -1,0 +1,1 @@
+**Willkommen im sfb wiki!** Hier findest du die Dokumentation unseres Projektes.
